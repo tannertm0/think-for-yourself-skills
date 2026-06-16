@@ -69,16 +69,10 @@ You do not run all of them. You reach for the one that matches the move you are 
 
 ## Install
 
-The easiest way is the plugin marketplace. Two commands, and you get all 9 skills plus updates
-whenever this repo changes. In Claude Code, run:
-
-```
-/plugin marketplace add tannertm0/think-for-yourself-skills
-/plugin install think-for-yourself@think-for-yourself-skills
-```
-
-Then start a new session. Say "help me think through this decision" and the matching skill loads
-from its description, or invoke one directly.
+The easiest way is the plugin marketplace, shown in [Quick install](#quick-install) above. It
+installs all 9 skills at once and updates them whenever this repo changes. After installing, start
+a new session and say "help me think through this decision," and the matching skill loads from its
+description, or invoke one directly.
 
 ### Manual install (no marketplace)
 
