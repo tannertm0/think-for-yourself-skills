@@ -10,6 +10,17 @@ tradeoffs, then refuses to pick. `red-team` attacks your plan so you find the ho
 The idea is simple. AI gives you questions, options, and information. You do the thinking and
 reach the conclusion. The full set of rules is in [PHILOSOPHY.md](PHILOSOPHY.md).
 
+## Quick install
+
+In Claude Code, run these two commands, then start a new session:
+
+```
+/plugin marketplace add tannertm0/think-for-yourself-skills
+/plugin install think-for-yourself@think-for-yourself-skills
+```
+
+That installs all 9 skills at once. See [Install](#install) below for the manual method.
+
 ## How it was made
 
 This whole library, and the post that launched it, were built by using these skills. The author
