@@ -58,18 +58,39 @@ You do not run all of them. You reach for the one that matches the move you are 
 
 ## Install
 
-Each skill is a folder with a `SKILL.md` inside. Claude Code loads skills from `~/.claude/skills/`.
-To install the whole library, copy each skill folder there:
+The easiest way is the plugin marketplace. Two commands, and you get all 9 skills plus updates
+whenever this repo changes. In Claude Code, run:
+
+```
+/plugin marketplace add tannertm0/think-for-yourself-skills
+/plugin install think-for-yourself@think-for-yourself-skills
+```
+
+Then start a new session. Say "help me think through this decision" and the matching skill loads
+from its description, or invoke one directly.
+
+### Manual install (no marketplace)
+
+If you would rather copy the files yourself, clone the repo and copy the skill folders into
+`~/.claude/skills/`:
 
 ```bash
-# from this directory
+git clone https://github.com/tannertm0/think-for-yourself-skills.git
+cd think-for-yourself-skills/think-for-yourself/skills
 for d in hamming first-principles options scout steelman red-team socratic express sit; do
   cp -r "$d" ~/.claude/skills/
 done
 ```
 
-Then start a new session and invoke one. For example, type `/socratic`, or just say "help me
-think through this decision" and the matching skill loads from its description.
+On Windows, use PowerShell:
+
+```powershell
+git clone https://github.com/tannertm0/think-for-yourself-skills.git
+cd think-for-yourself-skills\think-for-yourself\skills
+foreach ($d in 'hamming','first-principles','options','scout','steelman','red-team','socratic','express','sit') {
+  Copy-Item -Recurse -Force $d "$HOME\.claude\skills\"
+}
+```
 
 ## Testing
 

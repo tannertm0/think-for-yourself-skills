@@ -1,0 +1,14 @@
+{
+  "name": "think-for-yourself-skills",
+  "description": "Skills that help you think instead of thinking for you. AI gives options and questions, you reach the conclusion.",
+  "owner": {
+    "name": "tannertm0"
+  },
+  "plugins": [
+    {
+      "name": "think-for-yourself",
+      "source": "./think-for-yourself",
+      "description": "9 thinking skills: socratic, hamming, first-principles, options, scout, steelman, red-team, express, sit. AI is an option-giver, not a problem-solver."
+    }
+  ]
+}
